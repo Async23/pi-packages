@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="520" viewBox="0 0 1140 520" role="img" aria-label="Async23 Pi Packages monorepo architecture overview (dark theme)">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1140" height="520" rx="12" fill="#0d1117"/>
+
+  <!-- Host Runtime Banner -->
+  <rect x="28" y="22" width="1084" height="76" rx="10" fill="#16202e" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="50" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Pi Coding Agent Runtime</text>
+  <text x="50" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Async23 Pi Packages — 8 independently installable TypeScript extensions</text>
+  <rect x="1000.0" y="47" width="94.0" height="26" rx="6" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+  <text x="1047.0" y="64" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11.5" fill="#e6edf3">Native TUI</text>
+  <rect x="847.6" y="47" width="144.4" height="26" rx="6" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+  <text x="919.8" y="64" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11.5" fill="#e6edf3">Session Branching</text>
+  <rect x="716.8" y="47" width="122.8" height="26" rx="6" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+  <text x="778.2" y="64" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11.5" fill="#e6edf3">Slash Commands</text>
+  <rect x="586.0" y="47" width="122.8" height="26" rx="6" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+  <text x="647.4" y="64" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11.5" fill="#e6edf3">Extensions API</text>
+
+  <!-- Runtime -> Extensions Matrix Connector -->
+  <line x1="570.0" y1="98" x2="570.0" y2="122" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+
+  <!-- Package Matrix Container -->
+  <rect x="28" y="126" width="1084" height="344" rx="12" fill="none" stroke="#30363d" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Tier 1: Runtime Governance -->
+  <rect x="42" y="140" width="1056" height="152" rx="10" fill="#131b26" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="60" cy="159" r="4.5" fill="#58a6ff"/>
+  <text x="72" y="163.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#58a6ff">RUNTIME GOVERNANCE · CONTEXT, SKILLS, TOOLS &amp; MODEL POLICY</text>
+  <text x="1082" y="163.5" text-anchor="end" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" fill="#8b949e">4 packages</text>
+  <g>
+    <rect x="56.0" y="176.0" width="246.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="56.0" y="176.0" width="4" height="104.0" rx="2" fill="#58a6ff"/>
+    <text x="70.0" y="201.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">context-control</text>
+    <rect x="210.5" y="186.0" width="80.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="250.5" y="200.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#58a6ff">/context</text>
+    <text x="70.0" y="221.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-context-control</text>
+    <text x="70.0" y="245.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Enable or disable Context</text>
+    <text x="70.0" y="263.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">instruction files interactively</text>
+  </g>
+  <g>
+    <rect x="316.5" y="176.0" width="246.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="316.5" y="176.0" width="4" height="104.0" rx="2" fill="#58a6ff"/>
+    <text x="330.5" y="201.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">skill-control</text>
+    <rect x="479.0" y="186.0" width="72.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="515.0" y="200.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#58a6ff">/skills</text>
+    <text x="330.5" y="221.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-skill-control</text>
+    <text x="330.5" y="245.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Inspect native Skill routes</text>
+    <text x="330.5" y="263.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">and block or unblock Skills</text>
+  </g>
+  <g>
+    <rect x="577.0" y="176.0" width="246.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="577.0" y="176.0" width="4" height="104.0" rx="2" fill="#58a6ff"/>
+    <text x="591.0" y="201.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">tool-control</text>
+    <rect x="747.5" y="186.0" width="64.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="779.5" y="200.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#58a6ff">/tools</text>
+    <text x="591.0" y="221.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-tool-control</text>
+    <text x="591.0" y="245.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Control active LLM Tools</text>
+    <text x="591.0" y="263.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">scoped per session branch</text>
+  </g>
+  <g>
+    <rect x="837.5" y="176.0" width="246.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="837.5" y="176.0" width="4" height="104.0" rx="2" fill="#58a6ff"/>
+    <text x="851.5" y="201.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">codex-fast</text>
+    <rect x="1016.0" y="186.0" width="56.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="1044.0" y="200.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#58a6ff">/fast</text>
+    <text x="851.5" y="221.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-codex-fast</text>
+    <text x="851.5" y="245.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Toggle OpenAI Codex Fast</text>
+    <text x="851.5" y="263.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">mode directly inside Pi</text>
+  </g>
+
+  <!-- Tier 2 Left: MCP & Session Observability -->
+  <rect x="42" y="306" width="521.0" height="152" rx="10" fill="#121f18" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="60" cy="325" r="4.5" fill="#3fb950"/>
+  <text x="72" y="329.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3fb950">MCP &amp; SESSION OBSERVABILITY</text>
+  <text x="547.0" y="329.5" text-anchor="end" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" fill="#8b949e">2 packages</text>
+  <g>
+    <rect x="56.0" y="342.0" width="239.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="56.0" y="342.0" width="4" height="104.0" rx="2" fill="#3fb950"/>
+    <text x="70.0" y="367.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">mcp-control</text>
+    <rect x="227.5" y="352.0" width="56.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="255.5" y="366.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#3fb950">/mcp</text>
+    <text x="70.0" y="387.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-mcp-control</text>
+    <text x="70.0" y="411.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Agent-scoped MCP servers,</text>
+    <text x="70.0" y="429.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">tools, resources &amp; prompts</text>
+  </g>
+  <g>
+    <rect x="309.5" y="342.0" width="239.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="309.5" y="342.0" width="4" height="104.0" rx="2" fill="#3fb950"/>
+    <text x="323.5" y="367.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">sessions-studio</text>
+    <rect x="465.0" y="352.0" width="72.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="501.0" y="366.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#3fb950">/studio</text>
+    <text x="323.5" y="387.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-sessions-studio</text>
+    <text x="323.5" y="411.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Local session observability</text>
+    <text x="323.5" y="429.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">workbench &amp; browser replay</text>
+  </g>
+
+  <!-- Tier 2 Right: Terminal & Workstation UX -->
+  <rect x="577.0" y="306" width="521.0" height="152" rx="10" fill="#1c1627" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="595.0" cy="325" r="4.5" fill="#d2a8ff"/>
+  <text x="607.0" y="329.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d2a8ff">TERMINAL &amp; WORKSTATION UX</text>
+  <text x="1082.0" y="329.5" text-anchor="end" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" fill="#8b949e">2 packages</text>
+  <g>
+    <rect x="591.0" y="342.0" width="239.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="591.0" y="342.0" width="4" height="104.0" rx="2" fill="#d2a8ff"/>
+    <text x="605.0" y="367.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">notify</text>
+    <rect x="762.5" y="352.0" width="56.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="790.5" y="366.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#d2a8ff">macOS</text>
+    <text x="605.0" y="387.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-notify</text>
+    <text x="605.0" y="411.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Native macOS completion alerts</text>
+    <text x="605.0" y="429.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">with Ghostty/tmux focus jump</text>
+  </g>
+  <g>
+    <rect x="844.5" y="342.0" width="239.5" height="104.0" rx="8" fill="#1c222b" stroke="#343d48" stroke-width="1.2"/>
+    <rect x="844.5" y="342.0" width="4" height="104.0" rx="2" fill="#d2a8ff"/>
+    <text x="858.5" y="367.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">tmux-window-wrap</text>
+    <rect x="1016.0" y="352.0" width="56.0" height="21" rx="5" fill="#21262d" stroke="#38414d" stroke-width="1"/>
+    <text x="1044.0" y="366.5" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" font-weight="600" fill="#d2a8ff">tmux</text>
+    <text x="858.5" y="387.0" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="10.5" fill="#8b949e">@async23/pi-tmux-window-wrap</text>
+    <text x="858.5" y="411.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Report live Pi agent activity</text>
+    <text x="858.5" y="429.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">to aipane tmux status bar</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <rect x="28" y="482" width="1084" height="24" rx="6" fill="#141921"/>
+  <text x="570.0" y="498" text-anchor="middle" font-family="'SF Mono', 'Menlo', 'Monaco', Consolas, monospace" font-size="11" fill="#8b949e">npm workspaces monorepo · MIT License · Test locally: pi --no-extensions -e ./packages/&lt;name&gt;</text>
+</svg>
